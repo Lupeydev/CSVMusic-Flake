@@ -1,10 +1,10 @@
 { pkgs, lib, stdenv, copyDesktopItems, makeDesktopItem, autoPatchelfHook, ... }:
 let
   pname = "csvmusic";
-  version = "1.7.11";
+  version = "1.7.12";
   src = pkgs.fetchurl {
     url = "https://github.com/angall1/CSVMusic/releases/download/v${version}/CSVMusic-linux.zip";
-    hash = "sha256-NnWgevnUO+mEVz84D8KNpn8RCOeTzXhPWS1ALBdRjCg=";
+    hash = "sha256-YA4do+RDNK/bYiyrzenaOgYNlm/Z6UcWgBNCZTUAPaI=";
   };
 in
 stdenv.mkDerivation {
